@@ -21,4 +21,4 @@ jobs:
 
       - name: Upload files to S3
         run: |
-          aws s3 sync ./local-folder s3://loan-default-model-bucket-pro1-123456789012
+          aws s3 sync ./local-folder s3://loan-default-model-bucket-pro1-789
